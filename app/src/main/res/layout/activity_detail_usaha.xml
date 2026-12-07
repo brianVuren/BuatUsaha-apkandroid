@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F7FA"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tvJudulHalaman"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:text="Kartu Profil Usaha"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#1E293B"
+        android:layout_marginBottom="16dp" />
+
+    <RelativeLayout
+        android:id="@+id/cardProfilUsaha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tvJudulHalaman"
+        android:layout_marginTop="12dp"
+        android:background="#FFFFFF"
+        android:padding="20dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/tvHasilKategori"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_alignParentEnd="true"
+            android:background="#DBEAFE"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:text="Kategori"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:textColor="#1D4ED8" />
+
+        <TextView
+            android:id="@+id/tvHasilNama"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_toStartOf="@id/tvHasilKategori"
+            android:layout_marginEnd="8dp"
+            android:text="Nama Usaha"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0F172A" />
+
+        <TextView
+            android:id="@+id/tvHasilTelepon"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvHasilNama"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="16dp"
+            android:text="Telepon: -"
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+        <TextView
+            android:id="@+id/tvHasilAlamat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/tvHasilTelepon"
+            android:layout_alignParentStart="true"
+            android:layout_marginTop="8dp"
+            android:text="Alamat: -"
+            android:textSize="15sp"
+            android:textColor="#475569" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/layoutTombolAksi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+
+        <Button
+            android:id="@+id/btnKembali"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_alignParentBottom="true"
+            android:text="Ubah Data Usaha"
+            android:backgroundTint="#64748B"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnCekLokasi"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_above="@id/btnKembali"
+            android:layout_marginBottom="10dp"
+            android:text="Buka Lokasi di Peta"
+            android:backgroundTint="#0284C7"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/btnHubungi"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_above="@id/btnCekLokasi"
+            android:layout_marginBottom="10dp"
+            android:text="Hubungi Usaha (Telepon)"
+            android:backgroundTint="#16A34A"
+            android:textColor="#FFFFFF" />
+
+    </RelativeLayout>
+
+</RelativeLayout>
